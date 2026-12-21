@@ -1,0 +1,6 @@
+{
+  "name": "VitalLeaf",
+  "description": "Daily curated health tips, wellness guides, and practical habits across nutrition, sleep, movement, and mindfulness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

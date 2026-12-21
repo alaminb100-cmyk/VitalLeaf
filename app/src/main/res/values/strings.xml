@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">VitalLeaf</string>
+    <string name="nav_today">Today</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_saved">Saved</string>
+    <string name="tip_of_the_day">Tip of the Day</string>
+    <string name="read_guide">Read Guide</string>
+    <string name="shuffle_tip">Next tip</string>
+    <string name="search_placeholder">Search health tips, habits…</string>
+    <string name="health_disclaimer_title">Wellness Notice</string>
+    <string name="health_disclaimer_body">VitalLeaf shares general evidence-informed wellness tips for everyday living. Content is for informational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment.</string>
+    <string name="share_tip_chooser">Share health tip</string>
+</resources>
